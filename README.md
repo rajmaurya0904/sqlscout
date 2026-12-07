@@ -24,7 +24,9 @@ pip install -e ".[dev]"
 
 ## Limitations
 
-<!-- Honest and short: what it does NOT do, known gaps. -->
+- Supports only PostgreSQL and SQLite databases; other DBMSs are not yet implemented.
+- Does not generate ER diagrams or visual schema representations.
+- Edge cases like circular foreign key references or extremely large schemas may cause performance degradation.
 
 ## Development
 
